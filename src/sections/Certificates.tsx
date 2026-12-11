@@ -34,7 +34,16 @@ const certificates: Certificate[] = [
     file: "/data-analyst-internship-certificate.pdf",
     icon: <Award size={25} />,
   },
-];
+
+  {
+   title: "AI Tool Workshop Certificate",
+   issuer: "be10x",
+   description:
+   "Completed the AI Tools & Claude Workshop by be10x, gaining hands-on skills in AI-powered presentations, data analysis, and coding/debugging using AI tools.",
+  file: "/be10x-AI%20tools-certificate.pdf",
+  icon: <Award size={25} />,
+  },
+   ];
 
 export default function Certificates() {
   const [selectedCertificate, setSelectedCertificate] =
@@ -68,15 +77,15 @@ export default function Certificates() {
           </h2>
 
           <p className="mx-auto mt-5 max-w-2xl text-base leading-7 text-[var(--muted)]">
-            Certifications and professional experience that support my journey
-            in Data Science and Data Analytics.
+            Certifications and professional learning experiences that support my
+               journey in Data Science, Data Analytics, and Artificial Intelligence.
           </p>
 
           <div className="mx-auto mt-6 h-1 w-16 rounded-full bg-cyan-400 shadow-[0_0_18px_rgba(34,211,238,0.35)]" />
         </motion.div>
 
         {/* Certificate Cards */}
-        <div className="grid gap-6 md:grid-cols-2">
+        <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
           {certificates.map((certificate, index) => (
             <motion.button
               key={certificate.title}
